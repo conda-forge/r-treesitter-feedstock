@@ -3,7 +3,7 @@
 
 package:
   name: r-treesitter
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3502fedfd6488a49808139437c3abd106fd2b6c92fc9e8e31f55c091508dbdb2
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
